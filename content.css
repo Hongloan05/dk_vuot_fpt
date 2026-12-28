@@ -1,0 +1,559 @@
+/* FAP Học Vượt - Timetable Extension Styles */
+
+#fhv-root {
+  margin-bottom: 18px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #1e293b;
+}
+
+.fhv-shell {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  overflow: hidden;
+}
+
+/* Header bar */
+.fhv-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  flex-wrap: wrap;
+}
+
+.fhv-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.fhv-brand-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.fhv-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.fhv-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fhv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  line-height: 1.2;
+}
+
+.fhv-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+.fhv-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Body */
+.fhv-body {
+  padding: 14px 16px 16px;
+}
+
+.fhv-body.fhv-collapsed {
+  display: none;
+}
+
+/* Toolbar */
+.fhv-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.fhv-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.fhv-section-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.fhv-count-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.fhv-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.fhv-search-input {
+  width: 220px;
+  max-width: 100%;
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.fhv-search-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+/* Subject filter pills */
+.fhv-subjects-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.fhv-filter-label {
+  font-size: 12.5px;
+  color: #64748b;
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+.fhv-subject-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.fhv-subject-pill:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.fhv-subject-pill.fhv-active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+}
+
+.fhv-subject-pill.fhv-empty-subject {
+  opacity: 0.6;
+}
+
+/* Status / toast banner */
+.fhv-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  color: #0369a1;
+  font-size: 12.5px;
+}
+
+.fhv-status-bar.fhv-hidden {
+  display: none;
+}
+
+.fhv-status-bar.fhv-status-success {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #047857;
+}
+
+.fhv-status-bar.fhv-status-warn {
+  background: #fffbeb;
+  border-color: #fde68a;
+  color: #b45309;
+}
+
+/* Timetable table */
+.fhv-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.fhv-table {
+  width: 100%;
+  min-width: 820px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background: #ffffff;
+}
+
+.fhv-table th,
+.fhv-table td {
+  border: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.fhv-corner-th {
+  width: 84px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-align: center;
+  padding: 10px 6px;
+  vertical-align: middle !important;
+}
+
+.fhv-day-th {
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-align: center;
+  padding: 10px 6px;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+.fhv-day-th:hover {
+  background: #1d4ed8;
+}
+
+.fhv-day-th.fhv-disabled-filter {
+  background: #94a3b8;
+  opacity: 0.78;
+}
+
+.fhv-slot-th {
+  width: 84px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-align: center;
+  padding: 10px 6px;
+  cursor: pointer;
+  user-select: none;
+  vertical-align: middle !important;
+  transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+.fhv-slot-th:hover {
+  background: #1d4ed8;
+}
+
+.fhv-slot-th.fhv-disabled-filter {
+  background: #94a3b8;
+  opacity: 0.78;
+}
+
+.fhv-slot-time {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+  font-weight: 500;
+  opacity: 0.88;
+}
+
+.fhv-cell {
+  padding: 6px;
+  min-height: 62px;
+  background: #ffffff;
+  transition: background 0.15s ease;
+}
+
+.fhv-cell.fhv-cell-muted {
+  background: #f8fafc;
+}
+
+.fhv-cell-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Class cards */
+.fhv-card {
+  position: relative;
+  padding: 6px 8px;
+  border-radius: 7px;
+  border: 1.5px solid var(--fhv-border, #cbd5e1);
+  background: var(--fhv-bg, #f1f5f9);
+  color: #0f172a;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+  text-align: left;
+  line-height: 1.3;
+}
+
+.fhv-card:hover,
+.fhv-card.fhv-hovered {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.14);
+  border-color: #1d4ed8;
+  z-index: 2;
+}
+
+.fhv-table.fhv-has-hover .fhv-card:not(.fhv-hovered) {
+  opacity: 0.42;
+}
+
+.fhv-card.fhv-selected {
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.35);
+}
+
+.fhv-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.fhv-card-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.fhv-card-subj {
+  flex-shrink: 0;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(15, 23, 42, 0.08);
+  color: #1e293b;
+}
+
+.fhv-card-meta {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #334155;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+
+.fhv-card-room {
+  font-weight: 600;
+}
+
+.fhv-card-lect {
+  color: #475569;
+}
+
+.fhv-card-selected-tag {
+  margin-top: 3px;
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  color: #1d4ed8;
+}
+
+/* Loading & empty */
+.fhv-empty-state {
+  padding: 28px 16px;
+  text-align: center;
+  color: #64748b;
+  font-size: 13.5px;
+}
+
+.fhv-hint-row {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 11.5px;
+  color: #64748b;
+}
+
+.fhv-reset-link {
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 11.5px;
+}
+
+.fhv-reset-link:hover {
+  text-decoration: underline;
+}
+
+/* Quick reason templates box */
+.fhv-reason-box {
+  margin-top: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.fhv-reason-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.fhv-reason-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  white-space: nowrap;
+}
+
+.fhv-reason-select {
+  flex: 1;
+  min-width: 240px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 13px;
+  line-height: 1.4;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.fhv-reason-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.fhv-reason-fill-btn {
+  white-space: nowrap;
+  padding: 7px 14px;
+}
+
+/* Dark theme compatibility for FAP 2.0 */
+html[data-bs-theme="dark"] .fhv-reason-box {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+html[data-bs-theme="dark"] .fhv-reason-label {
+  color: #e2e8f0;
+}
+
+html[data-bs-theme="dark"] .fhv-reason-select {
+  background: #1e293b;
+  border-color: #475569;
+  color: #f8fafc;
+}
+
+html[data-bs-theme="dark"] .fhv-shell {
+  background: #1e293b;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+html[data-bs-theme="dark"] .fhv-header {
+  background: #0f172a;
+  border-bottom-color: #334155;
+}
+
+html[data-bs-theme="dark"] .fhv-title,
+html[data-bs-theme="dark"] .fhv-section-label {
+  color: #f8fafc;
+}
+
+html[data-bs-theme="dark"] .fhv-btn,
+html[data-bs-theme="dark"] .fhv-search-input {
+  background: #0f172a;
+  border-color: #475569;
+  color: #f8fafc;
+}
+
+html[data-bs-theme="dark"] .fhv-subject-pill {
+  background: #0f172a;
+  border-color: #334155;
+  color: #cbd5e1;
+}
+
+html[data-bs-theme="dark"] .fhv-table,
+html[data-bs-theme="dark"] .fhv-cell {
+  background: #1e293b;
+}
+
+html[data-bs-theme="dark"] .fhv-cell.fhv-cell-muted {
+  background: #0f172a;
+}
+
+html[data-bs-theme="dark"] .fhv-table th,
+html[data-bs-theme="dark"] .fhv-table td {
+  border-color: #334155;
+}
